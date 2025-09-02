@@ -1,0 +1,84 @@
+div{
+    background: aqua;
+    width: 200px;
+    height: 200px;
+}
+span{
+    background: aquamarine;
+    width: 200px;
+    height: 200px;
+}
+
+.class1{
+   background: aqua;
+   display: inline;
+   width: 200px;
+    height: 200px;
+}
+
+.class2{
+    background: aquamarine;
+    display: inline;
+    width: 200px;
+    height: 200px;
+}
+
+.class11{
+    background: aqua;
+    display: block;
+    width: 200px;
+    height: 200px;
+}
+.class22{
+    background: aquamarine;
+    display: block;
+    width: 200px;
+    height: 200px;
+}
+
+.class111{
+    background: aqua;
+    width: 200px;
+    height: 200px;
+}
+.class222{
+    background: aquamarine;
+    width: 200px;
+    height: 200px;
+    display: none;
+}
+
+.clas1{
+    background: aqua;
+    width: 200px;
+    height: 200px;
+    visibility: hidden;
+    display: inline-block;
+}
+
+.clas2{
+    background: aquamarine;
+    width: 200px;
+    height: 200px;
+    display:inline-block ;
+}
+
+.flex1{
+    background:aqua;
+    display: flex;
+}
+
+.flex2{
+    background: aquamarine;
+    display: flex;
+}
+
+.container{
+display: flex;
+gap: 2rem;
+}
+
+.container2{
+display: grid;
+gap: 2rem;
+}
